@@ -28,13 +28,28 @@ Everything you change is saved into a **mod**: a folder inside gen1recomp's `mod
 2. Open the **mod picker** next to it and choose **+ New mod…**.
 3. Type a **mod id**: a short name with letters, numbers, `_` or `-`, for example `my_first_mod`. Click **Create**.
 
-The studio creates `mods/my_first_mod/` and selects it. You can look around without a mod, but you can't save.
+The studio creates the mod's folder and selects it. You can look around without a mod, but you can't save.
+
+### What's in a new mod
+
+- `manifest.json`: the mod's name, version and the games it's for (edit it later with gear menu → **Mod details…**). With the developer copy, gen1recomp's own tool makes it (`modkit scaffold`); with a normal download, the studio writes a basic one itself.
+- `main.lua`: loads the studio's file. You don't need to touch it.
+- `studio_content.lua`: all your changes, rewritten on every save.
+
+Later, on save, the studio adds your imported art and sounds (`assets/studio/`), a few more `studio_*.lua` files when you use those features, and `DIFFERENCES.md`, a list of everything the mod changes.
+
+### Where it's saved
+
+- **Developer copy:** in the `mods` folder of your gen1recomp folder.
+- **Normal download:** in the game's save folder, `%APPDATA%\pokemon-love2d\mods\`, because that's the copy the game runs. In portable mode (a `portable.txt` next to `gen1recomp.exe`), it's the `mods` folder next to the game.
+
+Gear menu → **Open mod folder** shows it.
 
 > **Tip:** changes you made before creating the mod aren't lost. They go into the new mod on the next save.
 
 ## The screen at a glance
 
-> _Screenshot with the parts labeled: TODO_
+![The studio with its parts labeled: game and mod pickers, gear menu, workspaces, undo/redo, changes, Play from here and Save](images/screenshots/overview.png)
 
 - **Top bar**, from left to right:
   - **Game** and **mod** pickers.

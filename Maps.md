@@ -102,7 +102,7 @@ A person's **Role** decides what happens when the player talks to them:
 
 ## Connections
 
-Routes and towns are joined at their edges. In the map's properties, under **Connections**, pick the map for each side (north, south, west, east). The arrows shift it along that edge one block at a time. The other map gets the matching connection automatically.
+Routes and towns are joined at their edges. In the map's properties, under **Connections**, pick the map for each side needed (north, south, west, east). The arrows shift it along that edge one block at a time. The other map gets the matching connection automatically.
 
 ## Map properties
 

@@ -74,11 +74,11 @@ Maps pick their palette in their properties, Pokémon and trainers on their own 
 
 ## Town Map
 
-The map of the region on the START menu and the Fly screen.
+The map of the region (also for the Fly screen).
 
 - **Paint the Town Map** with the game's tiles, or **+ Import tiles** your own.
 - **Places:** pick a map, then **Place on the map** and click a square. Give it a **Name**, or put it on the **Same spot as…** another map (like a building in its town).
-- **Cursor comes after…:** where the cursor stops at the place when the player moves through the map.
+- **Cursor comes after…:** where the cursor stops when clicking through the locations.
 - **Show places** marks every place on the map.
 - **Back to the game's Town Map** undoes everything.
 
