@@ -76,7 +76,7 @@ The **+** buttons in the toolbar add things at the cursor (or the middle of the 
 | **+** <img src="images/icons/signpost.svg" width="16" alt="sign"> | A **sign** |
 | **+** <img src="images/icons/package.svg" width="16" alt="item ball"> | An **item ball**: a Poké Ball the player picks up |
 
-Select one (tool **S**) to edit it on the right. Drag it to move it, or use the arrow keys. **Delete** removes it.
+Select one (tool **S**) to edit it on the right. Drag it to move it, or use the arrow keys. **Delete** removes it. For one the game already has, **Revert to base** puts just that one back the way the game has it; what it says has its own **Back to the game's text** button under the text.
 
 ### Warps and doors
 
