@@ -2,7 +2,7 @@
 
 The **Maps** workspace (key **1**) is where you paint towns, routes and buildings, and place everything the player meets there.
 
-> _Screenshot of the Maps workspace: TODO_
+![The Maps workspace: map list on the left, toolbar and map in the middle, block palette and map properties on the right](images/screenshots/maps.png)
 
 ## Moving around
 
