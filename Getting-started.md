@@ -18,7 +18,7 @@ The studio looks for updates by itself shortly after it starts. You can also che
 ## First start
 
 1. **Your gen1recomp folder.** If the studio can't find gen1recomp by itself, it says *Could not reach gen1recomp*. Click **Choose gen1recomp folder…** and pick your gen1recomp developer copy (the source code folder; with a normal download, the folder with `gen1recomp.exe`). The studio remembers it. To switch later, open the gear menu.
-2. **"No supported ROM imported"?** Start gen1recomp once with your Red, Blue or Yellow ROM, then start the studio again.
+2. **"No supported ROM imported"?** Make sure you have a gen1 rom imported in G1R, then start the studio again.
 
 ## Make a mod
 
@@ -89,7 +89,7 @@ More details: gen1recomp's [Running from source](https://github.com/bryanthaboi/
 ## Undo, revert and starting over
 
 - **Ctrl+Z** undoes your last change, also after saving, as long as the studio stays open.
-- Most pages have a **Revert to base** button that puts a map, Pokémon or trainer back the way the game has it.
+- Changed things get a **Revert** (or **Back to the game's …**) button that puts them back the way the game has it. For a map, it asks which parts to put back: layout, events, music, wild Pokémon, rules, and so on.
 - Switching to another mod with unsaved changes asks first; those changes would be lost.
 - To start over completely, make a new mod. Your old one stays in the `mods` folder.
 
