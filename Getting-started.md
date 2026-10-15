@@ -4,7 +4,7 @@ This page takes you from download to your first saved change.
 
 ## What you need
 
-- **[gen1recomp](https://github.com/bryanthaboi/gen1recomp).** The normal download (a release) works. So does a developer copy of its source code, which also unlocks a few extra tools (see [Normal download or developer copy?](#normal-download-or-developer-copy)).
+- **[gen1recomp](https://github.com/bryanthaboi/gen1recomp) as a developer copy (recommended).** That is gen1recomp's source code, and only it comes with the tools that check a mod before you share it. The normal download (a release) works too, but only for trying things out: see [Which gen1recomp should I use?](#which-gen1recomp-should-i-use).
 - **Your game imported once.** Start gen1recomp, pick Red, Blue or Yellow and give it your ROM. gen1recomp reads the data it needs out of your own ROM, and the studio works from that. Every version you imported shows up in the studio.
 - **Windows.** The studio is a Windows app for now.
 
@@ -17,7 +17,7 @@ The studio looks for updates by itself shortly after it starts. You can also che
 
 ## First start
 
-1. **Your gen1recomp folder.** If the studio can't find gen1recomp by itself, it says *Could not reach gen1recomp*. Click **Choose gen1recomp folder…** and pick the folder with `gen1recomp.exe` (or the source code folder). The studio remembers it. To switch later, open the gear menu.
+1. **Your gen1recomp folder.** If the studio can't find gen1recomp by itself, it says *Could not reach gen1recomp*. Click **Choose gen1recomp folder…** and pick your gen1recomp developer copy (the source code folder; with a normal download, the folder with `gen1recomp.exe`). The studio remembers it. To switch later, open the gear menu.
 2. **"No supported ROM imported"?** Start gen1recomp once with your Red, Blue or Yellow ROM, then start the studio again.
 
 ## Make a mod
@@ -42,7 +42,7 @@ The studio creates `mods/my_first_mod/` and selects it. You can look around with
   - **Workspace tabs:** Maps, Pokémon, Moves, Items, Trainers, Text, Events, Graphics, Global. Keys **1** to **9** switch between them.
   - <img src="images/icons/undo2.svg" width="16" alt="undo"> <img src="images/icons/redo2.svg" width="16" alt="redo"> **Undo / Redo:** one history for everything you change, in every workspace.
   - <img src="images/icons/file-diff.svg" width="16" alt="changes"> **Changes:** the page icon counts what your mod changes. Click it for a list, and click a line to jump there.
-  - <img src="images/icons/play.svg" width="16" alt="play"> **Play** and <img src="images/icons/save.svg" width="16" alt="save"> **Save**.
+  - <img src="images/icons/play.svg" width="16" alt="play"> **Play from here** and <img src="images/icons/save.svg" width="16" alt="save"> **Save**.
 - **Left:** the list of the workspace (maps, Pokémon, …), with search (**Ctrl+F**).
 - **Middle:** the map, or the page of what you picked.
 - **Right:** in Maps, the block palette above the properties of what you selected, and the **Encounters** tab at the bottom.
@@ -60,20 +60,31 @@ The studio writes your changes into the mod, in a file called `studio_content.lu
 
 ## Try it in the game
 
-- <img src="images/icons/play.svg" width="16" alt="play"> **Play** starts gen1recomp with your mod.
-- **Play from here** (next to it): click a spot on the map, and the game starts right there, from your active save. Saving is switched off in these test runs, so your save file stays as it is.
+Click <img src="images/icons/play.svg" width="16" alt="play"> **Play from here** in the top bar, then click a spot on the map. gen1recomp starts with your mod, and you stand right there, in your active save. Saving is switched off in these test runs, so your save file stays as it is.
 
 More in [[Testing your mod]].
 
-## Normal download or developer copy?
+## Which gen1recomp should I use?
 
-Some features need the developer copy of gen1recomp, because the tools for them only come with it:
+**Use the developer copy (the source code) if you want to share your mod.**
+
+Before you release a mod, it has to pass gen1recomp's checks: **Validate** and **lint** (gear menu → **Validate**). They catch mistakes that would break the mod for players, or files a mod isn't allowed to contain. Only the developer copy comes with these tools, so with a normal download the studio can't run them.
+
+What only works with the developer copy:
 
 - **Validate** and **Pack**: check a mod and package it for sharing.
 - The **RED++** (Game Boy Color) colors.
 - Showing the game's own events in the Events workspace.
 
-With a normal download, those parts are greyed out. Everything else works the same.
+With a normal download you can still edit and test everything; those parts are just greyed out. **Don't release a mod you couldn't validate.**
+
+### Getting the developer copy
+
+1. On [gen1recomp's GitHub page](https://github.com/bryanthaboi/gen1recomp), click **Code → Download ZIP** and unpack it. (Or, if you use git: `git clone https://github.com/bryanthaboi/gen1recomp.git`.)
+2. Put your ROM file into that folder and double-click **`Play-Windows.bat`**. The first time, it offers to install what's missing (Python 3 and LÖVE), sets the game up from your ROM and starts it.
+3. In the studio, pick that folder: gear menu → the folder row.
+
+More details: gen1recomp's [Running from source](https://github.com/bryanthaboi/gen1recomp/blob/main/docs/guides/running-from-source.md) guide.
 
 ## Undo, revert and starting over
 
