@@ -6,7 +6,7 @@
 **Editing**
 - [[Maps]]
 - [[Tilesets and graphics]]
-- [[Pokemon|Pokémon]]
+- [Pokémon](Pokemon)
 - [[Moves and items]]
 - [[Trainers]]
 - [[Text]]
