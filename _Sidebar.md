@@ -12,6 +12,7 @@
 - [[Text]]
 - [[Events]]
 - [[Global settings]]
+- [[Extending the studio]]
 
 **Your mod**
 - [[Testing your mod]]

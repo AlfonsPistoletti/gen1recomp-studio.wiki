@@ -26,6 +26,8 @@ Your edits are saved into a mod: the game itself and your ROM are never changed,
 | [[Events]] | Things that happen when you talk, step or enter a map: gifts, guards, coin sellers, cutscenes |
 | [[Global settings]] | Speeds, limits, the type chart and new types, status numbers, badges, Oak's speech, start values, starters, gifts, trades, Game Corner, music and sounds |
 
+For modders who write Lua: [[Extending the studio]] lets a mod add its own map kinds, painted areas and event commands to the studio.
+
 ## Help
 
 - [[Keyboard shortcuts]]: every key in one place.
